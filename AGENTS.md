@@ -45,8 +45,12 @@ Tässä järjestyksessä: sivu ei saa näkyä hakukoneille ennen kuin osoite ja 
 
 1. Tulossivu: `talvicup.py sivu --kohde <talvicup_fi>/docs --julkaise` datamoottorissa. Uusin kisa saa ankkurin
    `#viimeisin`, joten etusivun "Viimeisimmät tulokset" -nappi pysyy oikeana ilman muutoksia.
-2. Etusivun kisarivi: lisää ajetun kisan `slot`-kappaleen alkuun `<a class="res" href="tulokset/#kisa-N">Tulokset: kisa N</a>`
-   (vasta kun kisa on ajettu, muuten linkki ei osu mihinkään).
+2. Etusivun kisarivi: lisää ajetun kisan `slot`-kappaleen alkuun
+   `<a class="res" href="tulokset/#kisa-N">Alustavat tulokset: kisa N</a>` (vasta kun kisa on ajettu, muuten linkki ei
+   osu mihinkään). Kun kisa on vahvistettu, teksti on `Tulokset: kisa N`.
+3. Etusivun napit ja `hero-note` sanovat "alustava", koska uusimman kisan tulos ja sarjatilanne ovat alustavia kauden
+   loppuun asti. Kun koko sarja on lopullinen (tulossivulla tila "lopullinen"), vaihda napit muotoon "Kisan tulokset" ja
+   "Sarjatilanne" ja poista `hero-note`.
 
 ## Testit
 
