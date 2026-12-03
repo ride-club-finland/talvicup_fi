@@ -41,6 +41,13 @@ Tässä järjestyksessä: sivu ei saa näkyä hakukoneille ennen kuin osoite ja 
    `noindex` tulee generaattorista, eikä sitä muuteta käsin.
 5. Jos kisapäivät tai reitit ovat muuttuneet, aja `py tyokalut/tee_kalenteri.py` ja commitoi `docs/talvicup2027.ics`.
 
+## Kisaillan jälkeen
+
+1. Tulossivu: `talvicup.py sivu --kohde <talvicup_fi>/docs --julkaise` datamoottorissa. Uusin kisa saa ankkurin
+   `#viimeisin`, joten etusivun "Viimeisimmät tulokset" -nappi pysyy oikeana ilman muutoksia.
+2. Etusivun kisarivi: lisää ajetun kisan `slot`-kappaleen alkuun `<a class="res" href="tulokset/#kisa-N">Tulokset: kisa N</a>`
+   (vasta kun kisa on ajettu, muuten linkki ei osu mihinkään).
+
 ## Testit
 
 Ei koodia eikä testejä. Tarkista sivu selaimessa työpöytä- ja puhelinleveydellä.
