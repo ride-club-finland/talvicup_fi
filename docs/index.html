@@ -70,8 +70,12 @@ h2 { font: 900 clamp(2.3rem, 6vw, 3.4rem)/1 var(--display); text-transform: uppe
 .slot .prep { margin-top: 6px; font-size: .92rem; }
 .slot .res { display: inline-block; margin-bottom: 8px; padding: 5px 12px 6px; font: 700 1rem/1.1 var(--display); text-transform: uppercase; letter-spacing: .03em; text-decoration: none; color: #2a1503; background: var(--amber); border-radius: 3px; }
 .cta + .cta { margin-top: 10px; }
-.hero-note { display: inline-block; margin-top: 10px; max-width: 34em; padding: 7px 12px 8px; border-left: 4px solid var(--amber); background: rgb(3 16 46 / .85); font-size: 1rem; line-height: 1.35; color: var(--fg); }
-.hero-note b { color: var(--amber); text-transform: uppercase; letter-spacing: .04em; }
+.res-bar { position: relative; margin-top: 12px; padding-right: 28px; }
+.ear { position: absolute; top: -13px; right: -12px; padding: 3px 8px 4px; font: 700 .72rem/1 var(--display); letter-spacing: .08em; text-transform: uppercase; border-radius: 2px; transform: rotate(5deg); box-shadow: 0 2px 6px rgb(0 0 0 / .35); }
+.ear.alustava { color: var(--amber); background: var(--bg); box-shadow: inset 0 0 0 2px var(--amber), 0 2px 6px rgb(0 0 0 / .35); }
+.ear.vahvistettu { color: var(--bg); background: var(--ice); }
+.ear.vahvistettu::before { content: "\2713\00a0"; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .pause { padding: 12px 0 12px 112px; border-top: 1px solid var(--line); font: 600 1rem/1.2 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--ice); }
 .heads { margin-top: 20px; max-width: 40em; padding: 10px 16px 11px; border-left: 4px solid var(--amber); background: rgb(255 176 84 / .08); color: var(--fg); font-size: 1.02rem; line-height: 1.4; }
 .heads b { color: var(--amber); font-weight: 700; }
@@ -140,11 +144,7 @@ footer img { width: 160px; margin-bottom: 12px; }
     <h1><img src="assets/sanamerkki.webp" width="1000" height="208" alt="TalviCup"></h1>
     <p class="hero-key">6 kisaa · 5 parasta · to klo 18.30</p>
     <p class="hero-lead">Suomen Pyöräilyn virallinen e-pyöräilyn Suomen Cup ajetaan virtuaalisesti Zwiftissä. Avoin kaikille suomalaisille, alkaa torstaina 3.12.</p>
-    <div class="cta">
-      <a class="btn main" href="tulokset/#viimeisin">Kisan alustavat tulokset</a>
-      <a class="btn main" href="tulokset/#sarjatilanne">Alustava sarjatilanne</a>
-    </div>
-    <p class="hero-note"><b>Alustavat:</b> tulokset voivat vielä muuttua. Ne vahvistetaan korjausajan (48 h) jälkeen.</p>
+    <div class="cta"><!-- tulospalkki:alku --><a class="btn main res-bar" href="tulokset/#viimeisin">Tulokset: kisa 1 · Jarvis Seaside Sprint<span class="ear vahvistettu"><span class="sr">, </span>vahvistettu</span></a><!-- tulospalkki:loppu --></div>
     <div class="cta">
       <a class="btn alt" href="#kisat">Kisat ja linkit</a>
       <a class="btn alt" href="#mukaan">Näin pääset mukaan</a>
@@ -164,7 +164,7 @@ footer img { width: 160px; margin-bottom: 12px; }
         <img src="assets/hiutale_1.webp" width="240" height="240" alt="" loading="lazy">
         <p class="date"><small>Kisa 1 · to</small> 3.12.</p>
         <div><h3>Jarvis Seaside Sprint × 2</h3><p class="meta">Watopia · Pistekisa · 27,8 km · nousua 226 m</p><p class="angle">Nopeat kirit: kuka osuu pisteille</p></div>
-        <p class="slot"><a class="res" href="tulokset/#kisa-1">Alustavat tulokset: kisa 1</a><a href="https://www.zwift.com/events/view/5744383?eventSecret=ddddf476d215f31cd3fd">Kisalinkki: kisa 1</a><a class="prep" href="https://whatsonzwift.com/world/watopia/route/jarvis-seaside-sprint">Reitti ja profiili</a><a class="prep" href="assets/kisakortti_1.webp">Kisakortti (kuva)</a></p>
+        <p class="slot"><a class="res" href="tulokset/#kisa-1">Tulokset: kisa 1</a><a href="https://www.zwift.com/events/view/5744383?eventSecret=ddddf476d215f31cd3fd">Kisalinkki: kisa 1</a><a class="prep" href="https://whatsonzwift.com/world/watopia/route/jarvis-seaside-sprint">Reitti ja profiili</a><a class="prep" href="assets/kisakortti_1.webp">Kisakortti (kuva)</a></p>
       </li>
       <li class="race">
         <img src="assets/hiutale_2.webp" width="240" height="240" alt="" loading="lazy">
@@ -277,7 +277,7 @@ footer img { width: 160px; margin-bottom: 12px; }
   <div class="wrap">
     <p class="kick">Päivittyy kisojen jälkeen</p>
     <h2>Tulokset</h2>
-    <p class="intro">Kisakohtaiset tulokset ovat ZwiftPowerissa heti kisan jälkeen. Alustava sarjatilanne ja tiimien tulostaulu julkaistaan täällä kisaa seuraavana päivänä, ensimmäisen kerran kisan 1 jälkeen.</p>
+    <p class="intro">Kisakohtaiset tulokset ovat ZwiftPowerissa heti kisan jälkeen. Kisan tulokset, sarjatilanne ja tiimien tulostaulu julkaistaan täällä kisaa seuraavana päivänä alustavina, ja kisan tulokset vahvistetaan korjausajan (48 h) jälkeen. Etusivun tulospalkin kulmassa näkyy, onko viimeisin kisa alustava vai vahvistettu.</p>
     <p class="intro">Tulossivulla nimesi vieressä oleva merkki kertoo, mitä sinun pitää korjata, ja merkkiä napauttamalla näet ohjeen. Jos merkki on ✉, ota yhteyttä osoitteeseen <a href="mailto:info@talvicup.fi">info@talvicup.fi</a>. Merkki ei ole rangaistus, eikä se vaikuta pisteisiin.</p>
     <div class="cta"><a class="btn alt" href="tulokset/">Sarjatilanne</a></div>
   </div>
